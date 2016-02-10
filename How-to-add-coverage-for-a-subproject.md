@@ -28,4 +28,4 @@ This directs lcov to capture coverage data for a specific library, writing it to
 
 Then we need to collect the data from all libraries and add it to the main file:
 
-    LCOV -o ${LCOV_INFO} -a ${LCOV_INFO} -a MyLib.info -a YourLib.info -a YetAnotherLib.info
+    LCOV -o ${LCOV_INFO} -a ${LCOV_INFO} -a MyLib.info -a YetAnotherLib.info
