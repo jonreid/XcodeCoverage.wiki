@@ -22,7 +22,7 @@ Edit cleancov to add the path to be zeroed.
 
 Edit the `gather_coverage()` function in getcov. At the bottom, add something like
 
-    LCOV --capture -b "${MYLIB_OBJ}/MyLib" -d "${MYLIB_OBJ}" -o MyLib.info
+    LCOV --capture -b "${MYLIB_OBJ}" -d "${MYLIB_OBJ}" -o MyLib.info
 
 This directs lcov to capture coverage data for a specific library, writing it to the .info file.
 
