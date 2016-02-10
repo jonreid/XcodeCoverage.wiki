@@ -4,7 +4,7 @@ Out of the box, XcodeCoverage doesn't report code coverage for subprojects. But 
 
 For each subproject, enable coverage in the same configuration you use for the main target.
 
-## Add path to envcov.sh
+## Define path in envcov.sh
 
 Edit envcov.sh and define the path to the object folder of your subproject. If you're measuring the Debug configuration, make something like this:
 
