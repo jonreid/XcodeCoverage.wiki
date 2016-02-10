@@ -1,4 +1,4 @@
-Out of the box, XcodeCoverage doesn't report code coverage for subprojects. But it can be done.
+It takes some tweaking, but XcodeCoverage can report code coverage for subprojects.
 
 ## Enable coverage
 
