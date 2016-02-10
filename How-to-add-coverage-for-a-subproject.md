@@ -2,7 +2,7 @@ It takes some tweaking, but XcodeCoverage can report code coverage for subprojec
 
 ## Enable coverage
 
-For each subproject, enable coverage in the same configuration you use for the main target.
+For each subproject, enable coverage. **Important:** You must use the same configuration across subprojects and the main target.
 
 ## Define path in envcov.sh
 
